@@ -46,16 +46,3 @@ public class ATM {
 
 
 
-//Q4. Login Attempt System
-//
-//A user has three login attempts. If the password is correct, display “Login Successful” and stop the loop. Otherwise, display “Invalid Password.”
-
-//- Use: while and break
-
-
-
-//Q5. Skip Multiples of 3
-
-//Print numbers from 1 to 30, but skip all numbers divisible by 3.
-
-//- Use: for and continue
