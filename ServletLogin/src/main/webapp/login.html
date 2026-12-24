@@ -1,0 +1,42 @@
+
+<!--  1.Scenario: An institute wants students to log in using their registered username and password.
+
+Requirements:
+
+1.Create a login HTML page.
+
+2.Accept username and password.
+
+3.Send data to LoginServlet.
+
+4.Validate credentials.
+
+5.If credentials are correct, redirect to WelcomeServlet.
+
+6.Other>wise, display an invalid login message.-->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Login</title>
+</head>
+<body>
+
+    <h2>Student Login</h2>
+
+    <form action="LoginServlet" method="post">
+
+        Username:
+        <input type="text" name="username" required>
+        <br><br>
+
+        Password:
+        <input type="password" name="password" required>
+        <br><br>
+
+        <input type="submit" value="Login">
+
+    </form>
+
+</body>
+</html>

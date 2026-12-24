@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+</head>
+<body>
+
+    <h2>Student Registration Form</h2>
+
+    <form action="RegisterServlet" method="post">
+
+        Student Name:
+        <input type="text" name="studentName" required>
+        <br><br>
+
+        Email:
+        <input type="email" name="email" required>
+        <br><br>
+
+        Phone Number:
+        <input type="text" name="phone" required>
+        <br><br>
+
+        Course:
+        <select name="course">
+            <option value="Java Full Stack">Java Full Stack</option>
+            <option value="Python Full Stack">Python Full Stack</option>
+            <option value="Web Development">Web Development</option>
+            <option value="SQL Developer">SQL Developer</option>
+        </select>
+        <br><br>
+
+        <input type="submit" value="Register">
+
+    </form>
+
+</body>
+</html>
