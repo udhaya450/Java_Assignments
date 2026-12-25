@@ -1,0 +1,53 @@
+
+
+<<!--  1.Scenario: An HR department wants to store employee details in a MySQL database.
+
+Requirements:
+
+Create an employee registration form.
+
+Accept Employee ID, Name, Email, Department and Salary.
+
+Connect Servlet with MySQL using JDBC.
+
+Insert employee details into the database.
+
+Display a success or failure message.-->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Registration</title>
+</head>
+<body>
+
+    <h2>Employee Registration Form</h2>
+
+    <form action="EmployeeServlet" method="post">
+
+        Employee ID:
+        <input type="number" name="empId" required>
+        <br><br>
+
+        Employee Name:
+        <input type="text" name="name" required>
+        <br><br>
+
+        Email:
+        <input type="email" name="email" required>
+        <br><br>
+
+        Department:
+        <input type="text" name="department" required>
+        <br><br>
+
+        Salary:
+        <input type="number" name="salary" step="0.01" required>
+        <br><br>
+
+        <input type="submit" value="Register">
+
+    </form>
+
+</body>
+</html>
